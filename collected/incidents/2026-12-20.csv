@@ -1,0 +1,2 @@
+first_seen,last_seen,acc_id,link_id,corridor,hub,type_code,type_name,category,start,expected_end,info
+2026-12-20 11:15:00,2026-12-20 11:15:00,1115942,1180001800,yeouido_up,yeouido,A02,차량고장,accident,2026-12-20 11:09:00,2026-12-20 12:00:00,여의대로 (여의도(서울교) → 여의도공원앞) 3차로 차량고장
